@@ -1,0 +1,4 @@
+replicaCount: 1
+log_level: info
+tag: 1.0.0
+db_url: default_db_url

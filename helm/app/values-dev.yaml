@@ -1,0 +1,4 @@
+replicaCount: 3
+log_level: warning
+tag: 3.0.0
+db_url: dev_db_url
